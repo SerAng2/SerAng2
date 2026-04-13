@@ -6,7 +6,7 @@
 
 * **Языки:** Kotlin (основной), Java.
 * **Фреймворки и архитектура:** Clean Architecture, MVP, MVVM.
-* **Библиотеки:** Retrofit, OkHttp, Room, Coroutines, Koin, Dagger 2 / Hilt, Glide / Coil.
+* **Библиотеки:** Retrofit, OkHttp, Room, Coroutines, RxJava, Koin, Room.
 * **Контроль версий:** Git, GitHub.
 * **Дополнительно:** понимание принципов Material Design, опыт работы с REST API и JSON.
 
